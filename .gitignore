@@ -1,8 +1,10 @@
+
 # Python virtual environments
 venv/
 venv*/
 .venv/
 env/
+ENV/
 
 # Python cache
 __pycache__/
@@ -11,8 +13,24 @@ __pycache__/
 
 # Python packages
 *.egg-info/
-dist/
+.installed.cfg
+*.egg
 build/
+dist/
+.eggs/
+
+# Testing and coverage
+.pytest_cache/
+.tox/
+.nox/
+.coverage*
+htmlcov/
+
+# Linters and type checkers
+.ruff_cache/
+.mypy_cache/
+.pyre/
+.pytype/
 
 # IDE
 .idea/
@@ -20,3 +38,14 @@ build/
 
 # Environment variables
 .env
+.envrc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
