@@ -1,0 +1,8 @@
+requests==2.19.1
+urllib3==1.23
+flask
+PyYAML
+Jinja2
+click
+colorama==0.4.1
+six==1.12.0
