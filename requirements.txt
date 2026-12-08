@@ -5,4 +5,4 @@ PyYAML
 Jinja2
 click
 colorama==0.4.1
-six==1.12.0
+six==1.17.0
